@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PackBudget for iPhone and iPad – Support</title>
+<style>
+  :root { color-scheme: light dark; --fg: #16201a; --muted: #46564b; --bg: #f5f9f4; --accent: #2b6b3f; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e2ebe4; --muted: #b3c2b7; --bg: #0f1710; --accent: #7fcb90; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; overflow-wrap: break-word; }
+  h1 { color: var(--accent); margin-bottom: 4px; line-height: 1.25; }
+  h2 { margin-top: 32px; font-size: 1.15rem; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  li { margin-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+</style>
+</head>
+<body>
+<main>
+<h1>PackBudget support</h1>
+<p class="muted">PackBudget: Pack Weight List, for iPhone and iPad · Developer: Hasan Bayramoglu</p>
+
+<p>PackBudget keeps your gear and trips on your device. It has no account and no server.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:hasan.bayramoglu.developer@gmail.com">hasan.bayramoglu.developer@gmail.com</a>. Please say which device and iOS version you use.</p>
+
+<h2>How the weights are worked out</h2>
+<table>
+  <tr><th>Weight</th><th>What counts</th></tr>
+  <tr><td>Base weight</td><td>What you carry, without consumables</td></tr>
+  <tr><td>Consumables</td><td>What you carry and use up on the way, such as food, water and fuel</td></tr>
+  <tr><td>Total carried</td><td>Base weight and consumables</td></tr>
+  <tr><td>Worn</td><td>What is on your body</td></tr>
+  <tr><td>Skin-out</td><td>Total carried and worn</td></tr>
+</table>
+<ul>
+  <li><strong>An item is both worn and consumable.</strong> Then it counts only as worn.</li>
+  <li><strong>The target.</strong> It is compared with the base weight, so food, water and worn items don't use it up.</li>
+  <li><strong>A weight looks slightly off.</strong> Weights are rounded only on screen and in the PDF. The totals are added up from the exact values, so they can differ a little from the sum of the rounded ones.</li>
+</ul>
+
+<h2>Gear and trips</h2>
+<ul>
+  <li><strong>I changed an item and a trip changed too.</strong> Trips take the name, category and weight from your gear. Quantity belongs to the trip.</li>
+  <li><strong>Something is worn on one trip and packed on another.</strong> Open the trip, tap the item and change Worn or Consumable. This changes only that trip.</li>
+  <li><strong>I deleted an item by mistake.</strong> Deleting takes it off every trip and can't be undone. To leave something out of one trip, open the trip, tap the item and choose Remove from Trip.</li>
+  <li><strong>What If didn't change my trip.</strong> That is how it works: it only tries things out. To really leave an item out, remove it from the trip.</li>
+  <li><strong>I can't add more.</strong> The free version has up to 20 gear items and 1 trip.</li>
+  <li><strong>Grams or ounces.</strong> Choose the units in Settings › Weights. Your entries are converted, not changed.</li>
+</ul>
+
+<h2>Printing a checklist</h2>
+<ul>
+  <li>This needs PackBudget Pro. Open a trip, tap Printable Checklist, choose A4 or US Letter, then tap the share button and choose Print.</li>
+</ul>
+
+<h2>Your data</h2>
+<ul>
+  <li><strong>Moving to a new device.</strong> PackBudget doesn't sync. Your gear and trips move with a device backup or a direct transfer from your old iPhone or iPad.</li>
+  <li><strong>Deleting the app deletes your gear and trips.</strong> We have no copy and can't restore them.</li>
+</ul>
+
+<h2>PackBudget Pro</h2>
+<ul>
+  <li>PackBudget Pro is a monthly or yearly subscription. It adds unlimited gear items and trips and the printable PDF checklist, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
+  <li><strong>New device or reinstalled?</strong> In PackBudget, open Settings › See Plans and tap Restore Purchases.</li>
+  <li>Cancel or change your plan in the iOS Settings app under your Apple Account › Subscriptions. To avoid being charged after a free trial, cancel at least 24 hours before it ends. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<h2>About the weights</h2>
+<p>Weights come from the values you enter. Check your gear on a scale. PackBudget is a packing calculator, not route, weather or safety advice.</p>
+
+<h2>Privacy and terms</h2>
+<p>See the <a href="./">PackBudget privacy policy</a> and the <a href="https://e8013585.github.io/packbudget-ios-terms/">terms of use</a>.</p>
+</main>
+</body>
+</html>
